@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/../../.." vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../AOC2024" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../AOC2025" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_ConcurrentProgrammingJava" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_DataScience" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_DistributedProgrammingJava" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_FastAPI" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_FastAPI/reference_github_repo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_FastWebsiteWithAstro" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Coursera_ParallelProgrammingJava" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../FrontEnd/EpicWebDev_FullStackFoundations" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../FrontendMatters_Astro" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../FrontendMatters_Authn" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../byLang/ocaml/codespace-ocaml-try1-o3mini" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../pythonML/costins-pythonml-devcontainer-1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myGithub/zfork_AGIEval" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myGithub/zfork_aide-2048" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myGithub/zfork_mothership" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myGithub/zfork_ocaml-practice-exercises" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myGithub/zfork_presto" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myGithub/zfork_presto/presto-native-execution/velox" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/AstroStaticPortfolio" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/LucisGoogleAppScript" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/MCSP" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/MCSP/DevTime/devcontainers/minimal-miniconda-python" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/MCSP/DevTime/devcontainers/minimal-node-typescript" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/MCSP/DevTime/devcontainers/python-uv-0" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/MCSP/mcsp-localkube" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/MCSP/mcsp-try-kilocode" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/browsy-texty" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/msai" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/todo-react-devcontainer-codespace" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/todo-react-devcontainer-fromscratch" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/zExperiments" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/zExperiments/_ClaudeCodeDocker/testbed/simpleJconfig" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/zfork_oxcaml_playground" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../myProjects/zfork_oxcaml_playground/playground" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../zmyNotes" vcs="Git" />
+  </component>
+</project>
